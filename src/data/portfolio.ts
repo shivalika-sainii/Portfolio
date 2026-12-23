@@ -1,3 +1,5 @@
+const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export const PROFILE = {
   name: 'Shivalika Saini',
   shortName: 'Shivalika',
@@ -17,9 +19,9 @@ export const PROFILE = {
   phoneHref: 'tel:+916239250845',
   linkedin: 'https://linkedin.com/in/shivalika-saini-621982394',
   github: 'https://github.com/shivalika235sainii',
-  cvUrl: '/assets/aistudio/Shivalika_Saini_CV__4_a8e1a5ce.pdf',
+  cvUrl: assetUrl('/assets/aistudio/Shivalika_Saini_CV__4_a8e1a5ce.pdf'),
   cvDownloadName: 'Shivalika_Saini_CV.pdf',
-  photoUrl: '/assets/images/shivalika-profile.jpg',
+  photoUrl: assetUrl('/assets/images/shivalika-profile.jpg'),
 };
 
 export const HERO_STATS = [
@@ -78,21 +80,21 @@ export interface ProjectScreenshot {
 
 export const WANDERLUST_SCREENSHOTS: ProjectScreenshot[] = [
   {
-    url: '/assets/aistudio/Screenshot_2026-03-31_142021_af4a9b4d.png',
+    url: assetUrl('/assets/aistudio/Screenshot_2026-03-31_142021_af4a9b4d.png'),
     title: 'Explore Listings',
     caption:
       'Main homepage featuring search bar, category filters, tax display toggle, user auth links, and property cards.',
     alt: 'Wanderlust travel booking homepage showing search bar, categories, and four featured stay listings',
   },
   {
-    url: '/assets/aistudio/Screenshot_2026-12-22_224921_6c6b0dfd.png',
+    url: assetUrl('/assets/aistudio/Screenshot_2026-12-22_224921_6c6b0dfd.png'),
     title: 'Beachfront Card',
     caption:
       'Property listing card view highlighting Trending status, category tag, and nightly pricing in INR.',
     alt: 'Wanderlust listing card for Cozy Beachfront Cottage priced at 1,500 rupees per night',
   },
   {
-    url: '/assets/aistudio/Screenshot_2026-12-22_224945_645db994.png',
+    url: assetUrl('/assets/aistudio/Screenshot_2026-12-22_224945_645db994.png'),
     title: 'Mountain Retreat',
     caption:
       'Property card detail for Mountain Retreat featuring Rooms category and nightly pricing.',
@@ -207,7 +209,7 @@ export const CERTIFICATES: CertificateItem[] = [
     credentialNote:
       'National Skills Qualifications Framework Level 4 assessment (ELE/Q4701), issued via TBL Education (I) Pvt Ltd, Pathankot Centre.',
     credentialId: 'PRHBTUED762WP1SH · Issued 03/11/2023',
-    imageUrl: '/assets/aistudio/Skill_India_certificate_605ac736.jpeg',
+    imageUrl: assetUrl('/assets/aistudio/Skill_India_certificate_605ac736.jpeg'),
     imageAlt:
       'Skill India NSQF Level 4 certificate awarded to Shivalika Saini for IT Coordinator in School by ESSCI',
     focusAreas: [
@@ -225,7 +227,7 @@ export const CERTIFICATES: CertificateItem[] = [
     credentialNote:
       'Certificate of Completion for Delta (Full Stack Web Development), signed by Co-Founder Shradha Khapra.',
     credentialId: 'ID: 6b02fbc4963453c8aa03ebb5',
-    imageUrl: '/assets/aistudio/Screenshot_2026-12-22_224023_72dca6ea.png',
+    imageUrl: assetUrl('/assets/aistudio/Screenshot_2026-12-22_224023_72dca6ea.png'),
     imageAlt:
       'Apna College Delta Full Stack Web Development certificate of completion awarded to Shivalika Saini',
     focusAreas: [
@@ -243,7 +245,7 @@ export const CERTIFICATES: CertificateItem[] = [
     credentialNote:
       'Certificate of Merit from Centre for Professional Enhancement, Mittal School of Business · Grade A (held 01-09-2026 to 15-10-2026).',
     credentialId: 'Cert. No. 518630 · Issued 25-11-2026',
-    imageUrl: '/assets/aistudio/Screenshot_2026-12-22_224504_8b719544.png',
+    imageUrl: assetUrl('/assets/aistudio/Screenshot_2026-12-22_224504_8b719544.png'),
     imageAlt:
       'Lovely Professional University Certificate of Merit awarded to Shivalika Saini for NewGen AI course with Grade A',
     focusAreas: [
@@ -261,7 +263,7 @@ export const CERTIFICATES: CertificateItem[] = [
     credentialNote:
       'From Beginner to Advanced · 5 hours 31 minutes covering Python (Programming Language) and Data Engineering.',
     credentialId: 'ID: f54145cd12a6fde6a5e2734946b938ad335fb0478f258f8e49c4fbaa1531da92',
-    imageUrl: '/assets/aistudio/Screenshot_2026-12-22_224058_01e85228.png',
+    imageUrl: assetUrl('/assets/aistudio/Screenshot_2026-12-22_224058_01e85228.png'),
     imageAlt:
       'LinkedIn Learning completion certificate for Complete Guide to Python for Data Engineering awarded to Shivalika Saini',
     focusAreas: [
@@ -285,7 +287,7 @@ export const RESEARCH_PAPER = {
   journalNo: '63975',
   impactFactor: '7.95',
   paperUrl: 'http://www.jetir.org/view?paper=JETIR2610004',
-  certificateImageUrl: '/assets/aistudio/Research_paper_certifi_8e052fc9.jpeg',
+  certificateImageUrl: assetUrl('/assets/aistudio/Research_paper_certifi_8e052fc9.jpeg'),
   certificateImageAlt:
     "JETIR Certificate of Publication awarded to Shivalika Saini for Operational Excellence Through Nestlé's Embedded Values",
   description:
